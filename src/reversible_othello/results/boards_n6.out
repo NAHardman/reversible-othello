@@ -1,0 +1,817 @@
+BEFORE AND AFTER (6 squares, Black plays just to the left)
+
+⚫⚫⚫⚫⚫⚫  ->  no flip
+⚫⚫⚫⚫⚫⚪  ->  no flip
+⚫⚫⚫⚫⚫➖  ->  no flip
+⚫⚫⚫⚫⚪⚫  ->  no flip
+⚫⚫⚫⚫⚪⚪  ->  no flip
+⚫⚫⚫⚫⚪➖  ->  no flip
+⚫⚫⚫⚫➖⚫  ->  no flip
+⚫⚫⚫⚫➖⚪  ->  no flip
+⚫⚫⚫⚫➖➖  ->  no flip
+⚫⚫⚫⚪⚫⚫  ->  no flip
+⚫⚫⚫⚪⚫⚪  ->  no flip
+⚫⚫⚫⚪⚫➖  ->  no flip
+⚫⚫⚫⚪⚪⚫  ->  no flip
+⚫⚫⚫⚪⚪⚪  ->  no flip
+⚫⚫⚫⚪⚪➖  ->  no flip
+⚫⚫⚫⚪➖⚫  ->  no flip
+⚫⚫⚫⚪➖⚪  ->  no flip
+⚫⚫⚫⚪➖➖  ->  no flip
+⚫⚫⚫➖⚫⚫  ->  no flip
+⚫⚫⚫➖⚫⚪  ->  no flip
+⚫⚫⚫➖⚫➖  ->  no flip
+⚫⚫⚫➖⚪⚫  ->  no flip
+⚫⚫⚫➖⚪⚪  ->  no flip
+⚫⚫⚫➖⚪➖  ->  no flip
+⚫⚫⚫➖➖⚫  ->  no flip
+⚫⚫⚫➖➖⚪  ->  no flip
+⚫⚫⚫➖➖➖  ->  no flip
+⚫⚫⚪⚫⚫⚫  ->  no flip
+⚫⚫⚪⚫⚫⚪  ->  no flip
+⚫⚫⚪⚫⚫➖  ->  no flip
+⚫⚫⚪⚫⚪⚫  ->  no flip
+⚫⚫⚪⚫⚪⚪  ->  no flip
+⚫⚫⚪⚫⚪➖  ->  no flip
+⚫⚫⚪⚫➖⚫  ->  no flip
+⚫⚫⚪⚫➖⚪  ->  no flip
+⚫⚫⚪⚫➖➖  ->  no flip
+⚫⚫⚪⚪⚫⚫  ->  no flip
+⚫⚫⚪⚪⚫⚪  ->  no flip
+⚫⚫⚪⚪⚫➖  ->  no flip
+⚫⚫⚪⚪⚪⚫  ->  no flip
+⚫⚫⚪⚪⚪⚪  ->  no flip
+⚫⚫⚪⚪⚪➖  ->  no flip
+⚫⚫⚪⚪➖⚫  ->  no flip
+⚫⚫⚪⚪➖⚪  ->  no flip
+⚫⚫⚪⚪➖➖  ->  no flip
+⚫⚫⚪➖⚫⚫  ->  no flip
+⚫⚫⚪➖⚫⚪  ->  no flip
+⚫⚫⚪➖⚫➖  ->  no flip
+⚫⚫⚪➖⚪⚫  ->  no flip
+⚫⚫⚪➖⚪⚪  ->  no flip
+⚫⚫⚪➖⚪➖  ->  no flip
+⚫⚫⚪➖➖⚫  ->  no flip
+⚫⚫⚪➖➖⚪  ->  no flip
+⚫⚫⚪➖➖➖  ->  no flip
+⚫⚫➖⚫⚫⚫  ->  no flip
+⚫⚫➖⚫⚫⚪  ->  no flip
+⚫⚫➖⚫⚫➖  ->  no flip
+⚫⚫➖⚫⚪⚫  ->  no flip
+⚫⚫➖⚫⚪⚪  ->  no flip
+⚫⚫➖⚫⚪➖  ->  no flip
+⚫⚫➖⚫➖⚫  ->  no flip
+⚫⚫➖⚫➖⚪  ->  no flip
+⚫⚫➖⚫➖➖  ->  no flip
+⚫⚫➖⚪⚫⚫  ->  no flip
+⚫⚫➖⚪⚫⚪  ->  no flip
+⚫⚫➖⚪⚫➖  ->  no flip
+⚫⚫➖⚪⚪⚫  ->  no flip
+⚫⚫➖⚪⚪⚪  ->  no flip
+⚫⚫➖⚪⚪➖  ->  no flip
+⚫⚫➖⚪➖⚫  ->  no flip
+⚫⚫➖⚪➖⚪  ->  no flip
+⚫⚫➖⚪➖➖  ->  no flip
+⚫⚫➖➖⚫⚫  ->  no flip
+⚫⚫➖➖⚫⚪  ->  no flip
+⚫⚫➖➖⚫➖  ->  no flip
+⚫⚫➖➖⚪⚫  ->  no flip
+⚫⚫➖➖⚪⚪  ->  no flip
+⚫⚫➖➖⚪➖  ->  no flip
+⚫⚫➖➖➖⚫  ->  no flip
+⚫⚫➖➖➖⚪  ->  no flip
+⚫⚫➖➖➖➖  ->  no flip
+⚫⚪⚫⚫⚫⚫  ->  no flip
+⚫⚪⚫⚫⚫⚪  ->  no flip
+⚫⚪⚫⚫⚫➖  ->  no flip
+⚫⚪⚫⚫⚪⚫  ->  no flip
+⚫⚪⚫⚫⚪⚪  ->  no flip
+⚫⚪⚫⚫⚪➖  ->  no flip
+⚫⚪⚫⚫➖⚫  ->  no flip
+⚫⚪⚫⚫➖⚪  ->  no flip
+⚫⚪⚫⚫➖➖  ->  no flip
+⚫⚪⚫⚪⚫⚫  ->  no flip
+⚫⚪⚫⚪⚫⚪  ->  no flip
+⚫⚪⚫⚪⚫➖  ->  no flip
+⚫⚪⚫⚪⚪⚫  ->  no flip
+⚫⚪⚫⚪⚪⚪  ->  no flip
+⚫⚪⚫⚪⚪➖  ->  no flip
+⚫⚪⚫⚪➖⚫  ->  no flip
+⚫⚪⚫⚪➖⚪  ->  no flip
+⚫⚪⚫⚪➖➖  ->  no flip
+⚫⚪⚫➖⚫⚫  ->  no flip
+⚫⚪⚫➖⚫⚪  ->  no flip
+⚫⚪⚫➖⚫➖  ->  no flip
+⚫⚪⚫➖⚪⚫  ->  no flip
+⚫⚪⚫➖⚪⚪  ->  no flip
+⚫⚪⚫➖⚪➖  ->  no flip
+⚫⚪⚫➖➖⚫  ->  no flip
+⚫⚪⚫➖➖⚪  ->  no flip
+⚫⚪⚫➖➖➖  ->  no flip
+⚫⚪⚪⚫⚫⚫  ->  no flip
+⚫⚪⚪⚫⚫⚪  ->  no flip
+⚫⚪⚪⚫⚫➖  ->  no flip
+⚫⚪⚪⚫⚪⚫  ->  no flip
+⚫⚪⚪⚫⚪⚪  ->  no flip
+⚫⚪⚪⚫⚪➖  ->  no flip
+⚫⚪⚪⚫➖⚫  ->  no flip
+⚫⚪⚪⚫➖⚪  ->  no flip
+⚫⚪⚪⚫➖➖  ->  no flip
+⚫⚪⚪⚪⚫⚫  ->  no flip
+⚫⚪⚪⚪⚫⚪  ->  no flip
+⚫⚪⚪⚪⚫➖  ->  no flip
+⚫⚪⚪⚪⚪⚫  ->  no flip
+⚫⚪⚪⚪⚪⚪  ->  no flip
+⚫⚪⚪⚪⚪➖  ->  no flip
+⚫⚪⚪⚪➖⚫  ->  no flip
+⚫⚪⚪⚪➖⚪  ->  no flip
+⚫⚪⚪⚪➖➖  ->  no flip
+⚫⚪⚪➖⚫⚫  ->  no flip
+⚫⚪⚪➖⚫⚪  ->  no flip
+⚫⚪⚪➖⚫➖  ->  no flip
+⚫⚪⚪➖⚪⚫  ->  no flip
+⚫⚪⚪➖⚪⚪  ->  no flip
+⚫⚪⚪➖⚪➖  ->  no flip
+⚫⚪⚪➖➖⚫  ->  no flip
+⚫⚪⚪➖➖⚪  ->  no flip
+⚫⚪⚪➖➖➖  ->  no flip
+⚫⚪➖⚫⚫⚫  ->  no flip
+⚫⚪➖⚫⚫⚪  ->  no flip
+⚫⚪➖⚫⚫➖  ->  no flip
+⚫⚪➖⚫⚪⚫  ->  no flip
+⚫⚪➖⚫⚪⚪  ->  no flip
+⚫⚪➖⚫⚪➖  ->  no flip
+⚫⚪➖⚫➖⚫  ->  no flip
+⚫⚪➖⚫➖⚪  ->  no flip
+⚫⚪➖⚫➖➖  ->  no flip
+⚫⚪➖⚪⚫⚫  ->  no flip
+⚫⚪➖⚪⚫⚪  ->  no flip
+⚫⚪➖⚪⚫➖  ->  no flip
+⚫⚪➖⚪⚪⚫  ->  no flip
+⚫⚪➖⚪⚪⚪  ->  no flip
+⚫⚪➖⚪⚪➖  ->  no flip
+⚫⚪➖⚪➖⚫  ->  no flip
+⚫⚪➖⚪➖⚪  ->  no flip
+⚫⚪➖⚪➖➖  ->  no flip
+⚫⚪➖➖⚫⚫  ->  no flip
+⚫⚪➖➖⚫⚪  ->  no flip
+⚫⚪➖➖⚫➖  ->  no flip
+⚫⚪➖➖⚪⚫  ->  no flip
+⚫⚪➖➖⚪⚪  ->  no flip
+⚫⚪➖➖⚪➖  ->  no flip
+⚫⚪➖➖➖⚫  ->  no flip
+⚫⚪➖➖➖⚪  ->  no flip
+⚫⚪➖➖➖➖  ->  no flip
+⚫➖⚫⚫⚫⚫  ->  no flip
+⚫➖⚫⚫⚫⚪  ->  no flip
+⚫➖⚫⚫⚫➖  ->  no flip
+⚫➖⚫⚫⚪⚫  ->  no flip
+⚫➖⚫⚫⚪⚪  ->  no flip
+⚫➖⚫⚫⚪➖  ->  no flip
+⚫➖⚫⚫➖⚫  ->  no flip
+⚫➖⚫⚫➖⚪  ->  no flip
+⚫➖⚫⚫➖➖  ->  no flip
+⚫➖⚫⚪⚫⚫  ->  no flip
+⚫➖⚫⚪⚫⚪  ->  no flip
+⚫➖⚫⚪⚫➖  ->  no flip
+⚫➖⚫⚪⚪⚫  ->  no flip
+⚫➖⚫⚪⚪⚪  ->  no flip
+⚫➖⚫⚪⚪➖  ->  no flip
+⚫➖⚫⚪➖⚫  ->  no flip
+⚫➖⚫⚪➖⚪  ->  no flip
+⚫➖⚫⚪➖➖  ->  no flip
+⚫➖⚫➖⚫⚫  ->  no flip
+⚫➖⚫➖⚫⚪  ->  no flip
+⚫➖⚫➖⚫➖  ->  no flip
+⚫➖⚫➖⚪⚫  ->  no flip
+⚫➖⚫➖⚪⚪  ->  no flip
+⚫➖⚫➖⚪➖  ->  no flip
+⚫➖⚫➖➖⚫  ->  no flip
+⚫➖⚫➖➖⚪  ->  no flip
+⚫➖⚫➖➖➖  ->  no flip
+⚫➖⚪⚫⚫⚫  ->  no flip
+⚫➖⚪⚫⚫⚪  ->  no flip
+⚫➖⚪⚫⚫➖  ->  no flip
+⚫➖⚪⚫⚪⚫  ->  no flip
+⚫➖⚪⚫⚪⚪  ->  no flip
+⚫➖⚪⚫⚪➖  ->  no flip
+⚫➖⚪⚫➖⚫  ->  no flip
+⚫➖⚪⚫➖⚪  ->  no flip
+⚫➖⚪⚫➖➖  ->  no flip
+⚫➖⚪⚪⚫⚫  ->  no flip
+⚫➖⚪⚪⚫⚪  ->  no flip
+⚫➖⚪⚪⚫➖  ->  no flip
+⚫➖⚪⚪⚪⚫  ->  no flip
+⚫➖⚪⚪⚪⚪  ->  no flip
+⚫➖⚪⚪⚪➖  ->  no flip
+⚫➖⚪⚪➖⚫  ->  no flip
+⚫➖⚪⚪➖⚪  ->  no flip
+⚫➖⚪⚪➖➖  ->  no flip
+⚫➖⚪➖⚫⚫  ->  no flip
+⚫➖⚪➖⚫⚪  ->  no flip
+⚫➖⚪➖⚫➖  ->  no flip
+⚫➖⚪➖⚪⚫  ->  no flip
+⚫➖⚪➖⚪⚪  ->  no flip
+⚫➖⚪➖⚪➖  ->  no flip
+⚫➖⚪➖➖⚫  ->  no flip
+⚫➖⚪➖➖⚪  ->  no flip
+⚫➖⚪➖➖➖  ->  no flip
+⚫➖➖⚫⚫⚫  ->  no flip
+⚫➖➖⚫⚫⚪  ->  no flip
+⚫➖➖⚫⚫➖  ->  no flip
+⚫➖➖⚫⚪⚫  ->  no flip
+⚫➖➖⚫⚪⚪  ->  no flip
+⚫➖➖⚫⚪➖  ->  no flip
+⚫➖➖⚫➖⚫  ->  no flip
+⚫➖➖⚫➖⚪  ->  no flip
+⚫➖➖⚫➖➖  ->  no flip
+⚫➖➖⚪⚫⚫  ->  no flip
+⚫➖➖⚪⚫⚪  ->  no flip
+⚫➖➖⚪⚫➖  ->  no flip
+⚫➖➖⚪⚪⚫  ->  no flip
+⚫➖➖⚪⚪⚪  ->  no flip
+⚫➖➖⚪⚪➖  ->  no flip
+⚫➖➖⚪➖⚫  ->  no flip
+⚫➖➖⚪➖⚪  ->  no flip
+⚫➖➖⚪➖➖  ->  no flip
+⚫➖➖➖⚫⚫  ->  no flip
+⚫➖➖➖⚫⚪  ->  no flip
+⚫➖➖➖⚫➖  ->  no flip
+⚫➖➖➖⚪⚫  ->  no flip
+⚫➖➖➖⚪⚪  ->  no flip
+⚫➖➖➖⚪➖  ->  no flip
+⚫➖➖➖➖⚫  ->  no flip
+⚫➖➖➖➖⚪  ->  no flip
+⚫➖➖➖➖➖  ->  no flip
+⚪⚫⚫⚫⚫⚫  ->  ⚫⚫⚫⚫⚫⚫
+⚪⚫⚫⚫⚫⚪  ->  ⚫⚫⚫⚫⚫⚪
+⚪⚫⚫⚫⚫➖  ->  ⚫⚫⚫⚫⚫➖
+⚪⚫⚫⚫⚪⚫  ->  ⚫⚫⚫⚫⚪⚫
+⚪⚫⚫⚫⚪⚪  ->  ⚫⚫⚫⚫⚪⚪
+⚪⚫⚫⚫⚪➖  ->  ⚫⚫⚫⚫⚪➖
+⚪⚫⚫⚫➖⚫  ->  ⚫⚫⚫⚫➖⚫
+⚪⚫⚫⚫➖⚪  ->  ⚫⚫⚫⚫➖⚪
+⚪⚫⚫⚫➖➖  ->  ⚫⚫⚫⚫➖➖
+⚪⚫⚫⚪⚫⚫  ->  ⚫⚫⚫⚪⚫⚫
+⚪⚫⚫⚪⚫⚪  ->  ⚫⚫⚫⚪⚫⚪
+⚪⚫⚫⚪⚫➖  ->  ⚫⚫⚫⚪⚫➖
+⚪⚫⚫⚪⚪⚫  ->  ⚫⚫⚫⚪⚪⚫
+⚪⚫⚫⚪⚪⚪  ->  ⚫⚫⚫⚪⚪⚪
+⚪⚫⚫⚪⚪➖  ->  ⚫⚫⚫⚪⚪➖
+⚪⚫⚫⚪➖⚫  ->  ⚫⚫⚫⚪➖⚫
+⚪⚫⚫⚪➖⚪  ->  ⚫⚫⚫⚪➖⚪
+⚪⚫⚫⚪➖➖  ->  ⚫⚫⚫⚪➖➖
+⚪⚫⚫➖⚫⚫  ->  ⚫⚫⚫➖⚫⚫
+⚪⚫⚫➖⚫⚪  ->  ⚫⚫⚫➖⚫⚪
+⚪⚫⚫➖⚫➖  ->  ⚫⚫⚫➖⚫➖
+⚪⚫⚫➖⚪⚫  ->  ⚫⚫⚫➖⚪⚫
+⚪⚫⚫➖⚪⚪  ->  ⚫⚫⚫➖⚪⚪
+⚪⚫⚫➖⚪➖  ->  ⚫⚫⚫➖⚪➖
+⚪⚫⚫➖➖⚫  ->  ⚫⚫⚫➖➖⚫
+⚪⚫⚫➖➖⚪  ->  ⚫⚫⚫➖➖⚪
+⚪⚫⚫➖➖➖  ->  ⚫⚫⚫➖➖➖
+⚪⚫⚪⚫⚫⚫  ->  ⚫⚫⚪⚫⚫⚫
+⚪⚫⚪⚫⚫⚪  ->  ⚫⚫⚪⚫⚫⚪
+⚪⚫⚪⚫⚫➖  ->  ⚫⚫⚪⚫⚫➖
+⚪⚫⚪⚫⚪⚫  ->  ⚫⚫⚪⚫⚪⚫
+⚪⚫⚪⚫⚪⚪  ->  ⚫⚫⚪⚫⚪⚪
+⚪⚫⚪⚫⚪➖  ->  ⚫⚫⚪⚫⚪➖
+⚪⚫⚪⚫➖⚫  ->  ⚫⚫⚪⚫➖⚫
+⚪⚫⚪⚫➖⚪  ->  ⚫⚫⚪⚫➖⚪
+⚪⚫⚪⚫➖➖  ->  ⚫⚫⚪⚫➖➖
+⚪⚫⚪⚪⚫⚫  ->  ⚫⚫⚪⚪⚫⚫
+⚪⚫⚪⚪⚫⚪  ->  ⚫⚫⚪⚪⚫⚪
+⚪⚫⚪⚪⚫➖  ->  ⚫⚫⚪⚪⚫➖
+⚪⚫⚪⚪⚪⚫  ->  ⚫⚫⚪⚪⚪⚫
+⚪⚫⚪⚪⚪⚪  ->  ⚫⚫⚪⚪⚪⚪
+⚪⚫⚪⚪⚪➖  ->  ⚫⚫⚪⚪⚪➖
+⚪⚫⚪⚪➖⚫  ->  ⚫⚫⚪⚪➖⚫
+⚪⚫⚪⚪➖⚪  ->  ⚫⚫⚪⚪➖⚪
+⚪⚫⚪⚪➖➖  ->  ⚫⚫⚪⚪➖➖
+⚪⚫⚪➖⚫⚫  ->  ⚫⚫⚪➖⚫⚫
+⚪⚫⚪➖⚫⚪  ->  ⚫⚫⚪➖⚫⚪
+⚪⚫⚪➖⚫➖  ->  ⚫⚫⚪➖⚫➖
+⚪⚫⚪➖⚪⚫  ->  ⚫⚫⚪➖⚪⚫
+⚪⚫⚪➖⚪⚪  ->  ⚫⚫⚪➖⚪⚪
+⚪⚫⚪➖⚪➖  ->  ⚫⚫⚪➖⚪➖
+⚪⚫⚪➖➖⚫  ->  ⚫⚫⚪➖➖⚫
+⚪⚫⚪➖➖⚪  ->  ⚫⚫⚪➖➖⚪
+⚪⚫⚪➖➖➖  ->  ⚫⚫⚪➖➖➖
+⚪⚫➖⚫⚫⚫  ->  ⚫⚫➖⚫⚫⚫
+⚪⚫➖⚫⚫⚪  ->  ⚫⚫➖⚫⚫⚪
+⚪⚫➖⚫⚫➖  ->  ⚫⚫➖⚫⚫➖
+⚪⚫➖⚫⚪⚫  ->  ⚫⚫➖⚫⚪⚫
+⚪⚫➖⚫⚪⚪  ->  ⚫⚫➖⚫⚪⚪
+⚪⚫➖⚫⚪➖  ->  ⚫⚫➖⚫⚪➖
+⚪⚫➖⚫➖⚫  ->  ⚫⚫➖⚫➖⚫
+⚪⚫➖⚫➖⚪  ->  ⚫⚫➖⚫➖⚪
+⚪⚫➖⚫➖➖  ->  ⚫⚫➖⚫➖➖
+⚪⚫➖⚪⚫⚫  ->  ⚫⚫➖⚪⚫⚫
+⚪⚫➖⚪⚫⚪  ->  ⚫⚫➖⚪⚫⚪
+⚪⚫➖⚪⚫➖  ->  ⚫⚫➖⚪⚫➖
+⚪⚫➖⚪⚪⚫  ->  ⚫⚫➖⚪⚪⚫
+⚪⚫➖⚪⚪⚪  ->  ⚫⚫➖⚪⚪⚪
+⚪⚫➖⚪⚪➖  ->  ⚫⚫➖⚪⚪➖
+⚪⚫➖⚪➖⚫  ->  ⚫⚫➖⚪➖⚫
+⚪⚫➖⚪➖⚪  ->  ⚫⚫➖⚪➖⚪
+⚪⚫➖⚪➖➖  ->  ⚫⚫➖⚪➖➖
+⚪⚫➖➖⚫⚫  ->  ⚫⚫➖➖⚫⚫
+⚪⚫➖➖⚫⚪  ->  ⚫⚫➖➖⚫⚪
+⚪⚫➖➖⚫➖  ->  ⚫⚫➖➖⚫➖
+⚪⚫➖➖⚪⚫  ->  ⚫⚫➖➖⚪⚫
+⚪⚫➖➖⚪⚪  ->  ⚫⚫➖➖⚪⚪
+⚪⚫➖➖⚪➖  ->  ⚫⚫➖➖⚪➖
+⚪⚫➖➖➖⚫  ->  ⚫⚫➖➖➖⚫
+⚪⚫➖➖➖⚪  ->  ⚫⚫➖➖➖⚪
+⚪⚫➖➖➖➖  ->  ⚫⚫➖➖➖➖
+⚪⚪⚫⚫⚫⚫  ->  ⚫⚫⚫⚫⚫⚫
+⚪⚪⚫⚫⚫⚪  ->  ⚫⚫⚫⚫⚫⚪
+⚪⚪⚫⚫⚫➖  ->  ⚫⚫⚫⚫⚫➖
+⚪⚪⚫⚫⚪⚫  ->  ⚫⚫⚫⚫⚪⚫
+⚪⚪⚫⚫⚪⚪  ->  ⚫⚫⚫⚫⚪⚪
+⚪⚪⚫⚫⚪➖  ->  ⚫⚫⚫⚫⚪➖
+⚪⚪⚫⚫➖⚫  ->  ⚫⚫⚫⚫➖⚫
+⚪⚪⚫⚫➖⚪  ->  ⚫⚫⚫⚫➖⚪
+⚪⚪⚫⚫➖➖  ->  ⚫⚫⚫⚫➖➖
+⚪⚪⚫⚪⚫⚫  ->  ⚫⚫⚫⚪⚫⚫
+⚪⚪⚫⚪⚫⚪  ->  ⚫⚫⚫⚪⚫⚪
+⚪⚪⚫⚪⚫➖  ->  ⚫⚫⚫⚪⚫➖
+⚪⚪⚫⚪⚪⚫  ->  ⚫⚫⚫⚪⚪⚫
+⚪⚪⚫⚪⚪⚪  ->  ⚫⚫⚫⚪⚪⚪
+⚪⚪⚫⚪⚪➖  ->  ⚫⚫⚫⚪⚪➖
+⚪⚪⚫⚪➖⚫  ->  ⚫⚫⚫⚪➖⚫
+⚪⚪⚫⚪➖⚪  ->  ⚫⚫⚫⚪➖⚪
+⚪⚪⚫⚪➖➖  ->  ⚫⚫⚫⚪➖➖
+⚪⚪⚫➖⚫⚫  ->  ⚫⚫⚫➖⚫⚫
+⚪⚪⚫➖⚫⚪  ->  ⚫⚫⚫➖⚫⚪
+⚪⚪⚫➖⚫➖  ->  ⚫⚫⚫➖⚫➖
+⚪⚪⚫➖⚪⚫  ->  ⚫⚫⚫➖⚪⚫
+⚪⚪⚫➖⚪⚪  ->  ⚫⚫⚫➖⚪⚪
+⚪⚪⚫➖⚪➖  ->  ⚫⚫⚫➖⚪➖
+⚪⚪⚫➖➖⚫  ->  ⚫⚫⚫➖➖⚫
+⚪⚪⚫➖➖⚪  ->  ⚫⚫⚫➖➖⚪
+⚪⚪⚫➖➖➖  ->  ⚫⚫⚫➖➖➖
+⚪⚪⚪⚫⚫⚫  ->  ⚫⚫⚫⚫⚫⚫
+⚪⚪⚪⚫⚫⚪  ->  ⚫⚫⚫⚫⚫⚪
+⚪⚪⚪⚫⚫➖  ->  ⚫⚫⚫⚫⚫➖
+⚪⚪⚪⚫⚪⚫  ->  ⚫⚫⚫⚫⚪⚫
+⚪⚪⚪⚫⚪⚪  ->  ⚫⚫⚫⚫⚪⚪
+⚪⚪⚪⚫⚪➖  ->  ⚫⚫⚫⚫⚪➖
+⚪⚪⚪⚫➖⚫  ->  ⚫⚫⚫⚫➖⚫
+⚪⚪⚪⚫➖⚪  ->  ⚫⚫⚫⚫➖⚪
+⚪⚪⚪⚫➖➖  ->  ⚫⚫⚫⚫➖➖
+⚪⚪⚪⚪⚫⚫  ->  ⚫⚫⚫⚫⚫⚫
+⚪⚪⚪⚪⚫⚪  ->  ⚫⚫⚫⚫⚫⚪
+⚪⚪⚪⚪⚫➖  ->  ⚫⚫⚫⚫⚫➖
+⚪⚪⚪⚪⚪⚫  ->  ⚫⚫⚫⚫⚫⚫
+⚪⚪⚪⚪⚪⚪  ->  no flip
+⚪⚪⚪⚪⚪➖  ->  no flip
+⚪⚪⚪⚪➖⚫  ->  no flip
+⚪⚪⚪⚪➖⚪  ->  no flip
+⚪⚪⚪⚪➖➖  ->  no flip
+⚪⚪⚪➖⚫⚫  ->  no flip
+⚪⚪⚪➖⚫⚪  ->  no flip
+⚪⚪⚪➖⚫➖  ->  no flip
+⚪⚪⚪➖⚪⚫  ->  no flip
+⚪⚪⚪➖⚪⚪  ->  no flip
+⚪⚪⚪➖⚪➖  ->  no flip
+⚪⚪⚪➖➖⚫  ->  no flip
+⚪⚪⚪➖➖⚪  ->  no flip
+⚪⚪⚪➖➖➖  ->  no flip
+⚪⚪➖⚫⚫⚫  ->  no flip
+⚪⚪➖⚫⚫⚪  ->  no flip
+⚪⚪➖⚫⚫➖  ->  no flip
+⚪⚪➖⚫⚪⚫  ->  no flip
+⚪⚪➖⚫⚪⚪  ->  no flip
+⚪⚪➖⚫⚪➖  ->  no flip
+⚪⚪➖⚫➖⚫  ->  no flip
+⚪⚪➖⚫➖⚪  ->  no flip
+⚪⚪➖⚫➖➖  ->  no flip
+⚪⚪➖⚪⚫⚫  ->  no flip
+⚪⚪➖⚪⚫⚪  ->  no flip
+⚪⚪➖⚪⚫➖  ->  no flip
+⚪⚪➖⚪⚪⚫  ->  no flip
+⚪⚪➖⚪⚪⚪  ->  no flip
+⚪⚪➖⚪⚪➖  ->  no flip
+⚪⚪➖⚪➖⚫  ->  no flip
+⚪⚪➖⚪➖⚪  ->  no flip
+⚪⚪➖⚪➖➖  ->  no flip
+⚪⚪➖➖⚫⚫  ->  no flip
+⚪⚪➖➖⚫⚪  ->  no flip
+⚪⚪➖➖⚫➖  ->  no flip
+⚪⚪➖➖⚪⚫  ->  no flip
+⚪⚪➖➖⚪⚪  ->  no flip
+⚪⚪➖➖⚪➖  ->  no flip
+⚪⚪➖➖➖⚫  ->  no flip
+⚪⚪➖➖➖⚪  ->  no flip
+⚪⚪➖➖➖➖  ->  no flip
+⚪➖⚫⚫⚫⚫  ->  no flip
+⚪➖⚫⚫⚫⚪  ->  no flip
+⚪➖⚫⚫⚫➖  ->  no flip
+⚪➖⚫⚫⚪⚫  ->  no flip
+⚪➖⚫⚫⚪⚪  ->  no flip
+⚪➖⚫⚫⚪➖  ->  no flip
+⚪➖⚫⚫➖⚫  ->  no flip
+⚪➖⚫⚫➖⚪  ->  no flip
+⚪➖⚫⚫➖➖  ->  no flip
+⚪➖⚫⚪⚫⚫  ->  no flip
+⚪➖⚫⚪⚫⚪  ->  no flip
+⚪➖⚫⚪⚫➖  ->  no flip
+⚪➖⚫⚪⚪⚫  ->  no flip
+⚪➖⚫⚪⚪⚪  ->  no flip
+⚪➖⚫⚪⚪➖  ->  no flip
+⚪➖⚫⚪➖⚫  ->  no flip
+⚪➖⚫⚪➖⚪  ->  no flip
+⚪➖⚫⚪➖➖  ->  no flip
+⚪➖⚫➖⚫⚫  ->  no flip
+⚪➖⚫➖⚫⚪  ->  no flip
+⚪➖⚫➖⚫➖  ->  no flip
+⚪➖⚫➖⚪⚫  ->  no flip
+⚪➖⚫➖⚪⚪  ->  no flip
+⚪➖⚫➖⚪➖  ->  no flip
+⚪➖⚫➖➖⚫  ->  no flip
+⚪➖⚫➖➖⚪  ->  no flip
+⚪➖⚫➖➖➖  ->  no flip
+⚪➖⚪⚫⚫⚫  ->  no flip
+⚪➖⚪⚫⚫⚪  ->  no flip
+⚪➖⚪⚫⚫➖  ->  no flip
+⚪➖⚪⚫⚪⚫  ->  no flip
+⚪➖⚪⚫⚪⚪  ->  no flip
+⚪➖⚪⚫⚪➖  ->  no flip
+⚪➖⚪⚫➖⚫  ->  no flip
+⚪➖⚪⚫➖⚪  ->  no flip
+⚪➖⚪⚫➖➖  ->  no flip
+⚪➖⚪⚪⚫⚫  ->  no flip
+⚪➖⚪⚪⚫⚪  ->  no flip
+⚪➖⚪⚪⚫➖  ->  no flip
+⚪➖⚪⚪⚪⚫  ->  no flip
+⚪➖⚪⚪⚪⚪  ->  no flip
+⚪➖⚪⚪⚪➖  ->  no flip
+⚪➖⚪⚪➖⚫  ->  no flip
+⚪➖⚪⚪➖⚪  ->  no flip
+⚪➖⚪⚪➖➖  ->  no flip
+⚪➖⚪➖⚫⚫  ->  no flip
+⚪➖⚪➖⚫⚪  ->  no flip
+⚪➖⚪➖⚫➖  ->  no flip
+⚪➖⚪➖⚪⚫  ->  no flip
+⚪➖⚪➖⚪⚪  ->  no flip
+⚪➖⚪➖⚪➖  ->  no flip
+⚪➖⚪➖➖⚫  ->  no flip
+⚪➖⚪➖➖⚪  ->  no flip
+⚪➖⚪➖➖➖  ->  no flip
+⚪➖➖⚫⚫⚫  ->  no flip
+⚪➖➖⚫⚫⚪  ->  no flip
+⚪➖➖⚫⚫➖  ->  no flip
+⚪➖➖⚫⚪⚫  ->  no flip
+⚪➖➖⚫⚪⚪  ->  no flip
+⚪➖➖⚫⚪➖  ->  no flip
+⚪➖➖⚫➖⚫  ->  no flip
+⚪➖➖⚫➖⚪  ->  no flip
+⚪➖➖⚫➖➖  ->  no flip
+⚪➖➖⚪⚫⚫  ->  no flip
+⚪➖➖⚪⚫⚪  ->  no flip
+⚪➖➖⚪⚫➖  ->  no flip
+⚪➖➖⚪⚪⚫  ->  no flip
+⚪➖➖⚪⚪⚪  ->  no flip
+⚪➖➖⚪⚪➖  ->  no flip
+⚪➖➖⚪➖⚫  ->  no flip
+⚪➖➖⚪➖⚪  ->  no flip
+⚪➖➖⚪➖➖  ->  no flip
+⚪➖➖➖⚫⚫  ->  no flip
+⚪➖➖➖⚫⚪  ->  no flip
+⚪➖➖➖⚫➖  ->  no flip
+⚪➖➖➖⚪⚫  ->  no flip
+⚪➖➖➖⚪⚪  ->  no flip
+⚪➖➖➖⚪➖  ->  no flip
+⚪➖➖➖➖⚫  ->  no flip
+⚪➖➖➖➖⚪  ->  no flip
+⚪➖➖➖➖➖  ->  no flip
+➖⚫⚫⚫⚫⚫  ->  no flip
+➖⚫⚫⚫⚫⚪  ->  no flip
+➖⚫⚫⚫⚫➖  ->  no flip
+➖⚫⚫⚫⚪⚫  ->  no flip
+➖⚫⚫⚫⚪⚪  ->  no flip
+➖⚫⚫⚫⚪➖  ->  no flip
+➖⚫⚫⚫➖⚫  ->  no flip
+➖⚫⚫⚫➖⚪  ->  no flip
+➖⚫⚫⚫➖➖  ->  no flip
+➖⚫⚫⚪⚫⚫  ->  no flip
+➖⚫⚫⚪⚫⚪  ->  no flip
+➖⚫⚫⚪⚫➖  ->  no flip
+➖⚫⚫⚪⚪⚫  ->  no flip
+➖⚫⚫⚪⚪⚪  ->  no flip
+➖⚫⚫⚪⚪➖  ->  no flip
+➖⚫⚫⚪➖⚫  ->  no flip
+➖⚫⚫⚪➖⚪  ->  no flip
+➖⚫⚫⚪➖➖  ->  no flip
+➖⚫⚫➖⚫⚫  ->  no flip
+➖⚫⚫➖⚫⚪  ->  no flip
+➖⚫⚫➖⚫➖  ->  no flip
+➖⚫⚫➖⚪⚫  ->  no flip
+➖⚫⚫➖⚪⚪  ->  no flip
+➖⚫⚫➖⚪➖  ->  no flip
+➖⚫⚫➖➖⚫  ->  no flip
+➖⚫⚫➖➖⚪  ->  no flip
+➖⚫⚫➖➖➖  ->  no flip
+➖⚫⚪⚫⚫⚫  ->  no flip
+➖⚫⚪⚫⚫⚪  ->  no flip
+➖⚫⚪⚫⚫➖  ->  no flip
+➖⚫⚪⚫⚪⚫  ->  no flip
+➖⚫⚪⚫⚪⚪  ->  no flip
+➖⚫⚪⚫⚪➖  ->  no flip
+➖⚫⚪⚫➖⚫  ->  no flip
+➖⚫⚪⚫➖⚪  ->  no flip
+➖⚫⚪⚫➖➖  ->  no flip
+➖⚫⚪⚪⚫⚫  ->  no flip
+➖⚫⚪⚪⚫⚪  ->  no flip
+➖⚫⚪⚪⚫➖  ->  no flip
+➖⚫⚪⚪⚪⚫  ->  no flip
+➖⚫⚪⚪⚪⚪  ->  no flip
+➖⚫⚪⚪⚪➖  ->  no flip
+➖⚫⚪⚪➖⚫  ->  no flip
+➖⚫⚪⚪➖⚪  ->  no flip
+➖⚫⚪⚪➖➖  ->  no flip
+➖⚫⚪➖⚫⚫  ->  no flip
+➖⚫⚪➖⚫⚪  ->  no flip
+➖⚫⚪➖⚫➖  ->  no flip
+➖⚫⚪➖⚪⚫  ->  no flip
+➖⚫⚪➖⚪⚪  ->  no flip
+➖⚫⚪➖⚪➖  ->  no flip
+➖⚫⚪➖➖⚫  ->  no flip
+➖⚫⚪➖➖⚪  ->  no flip
+➖⚫⚪➖➖➖  ->  no flip
+➖⚫➖⚫⚫⚫  ->  no flip
+➖⚫➖⚫⚫⚪  ->  no flip
+➖⚫➖⚫⚫➖  ->  no flip
+➖⚫➖⚫⚪⚫  ->  no flip
+➖⚫➖⚫⚪⚪  ->  no flip
+➖⚫➖⚫⚪➖  ->  no flip
+➖⚫➖⚫➖⚫  ->  no flip
+➖⚫➖⚫➖⚪  ->  no flip
+➖⚫➖⚫➖➖  ->  no flip
+➖⚫➖⚪⚫⚫  ->  no flip
+➖⚫➖⚪⚫⚪  ->  no flip
+➖⚫➖⚪⚫➖  ->  no flip
+➖⚫➖⚪⚪⚫  ->  no flip
+➖⚫➖⚪⚪⚪  ->  no flip
+➖⚫➖⚪⚪➖  ->  no flip
+➖⚫➖⚪➖⚫  ->  no flip
+➖⚫➖⚪➖⚪  ->  no flip
+➖⚫➖⚪➖➖  ->  no flip
+➖⚫➖➖⚫⚫  ->  no flip
+➖⚫➖➖⚫⚪  ->  no flip
+➖⚫➖➖⚫➖  ->  no flip
+➖⚫➖➖⚪⚫  ->  no flip
+➖⚫➖➖⚪⚪  ->  no flip
+➖⚫➖➖⚪➖  ->  no flip
+➖⚫➖➖➖⚫  ->  no flip
+➖⚫➖➖➖⚪  ->  no flip
+➖⚫➖➖➖➖  ->  no flip
+➖⚪⚫⚫⚫⚫  ->  no flip
+➖⚪⚫⚫⚫⚪  ->  no flip
+➖⚪⚫⚫⚫➖  ->  no flip
+➖⚪⚫⚫⚪⚫  ->  no flip
+➖⚪⚫⚫⚪⚪  ->  no flip
+➖⚪⚫⚫⚪➖  ->  no flip
+➖⚪⚫⚫➖⚫  ->  no flip
+➖⚪⚫⚫➖⚪  ->  no flip
+➖⚪⚫⚫➖➖  ->  no flip
+➖⚪⚫⚪⚫⚫  ->  no flip
+➖⚪⚫⚪⚫⚪  ->  no flip
+➖⚪⚫⚪⚫➖  ->  no flip
+➖⚪⚫⚪⚪⚫  ->  no flip
+➖⚪⚫⚪⚪⚪  ->  no flip
+➖⚪⚫⚪⚪➖  ->  no flip
+➖⚪⚫⚪➖⚫  ->  no flip
+➖⚪⚫⚪➖⚪  ->  no flip
+➖⚪⚫⚪➖➖  ->  no flip
+➖⚪⚫➖⚫⚫  ->  no flip
+➖⚪⚫➖⚫⚪  ->  no flip
+➖⚪⚫➖⚫➖  ->  no flip
+➖⚪⚫➖⚪⚫  ->  no flip
+➖⚪⚫➖⚪⚪  ->  no flip
+➖⚪⚫➖⚪➖  ->  no flip
+➖⚪⚫➖➖⚫  ->  no flip
+➖⚪⚫➖➖⚪  ->  no flip
+➖⚪⚫➖➖➖  ->  no flip
+➖⚪⚪⚫⚫⚫  ->  no flip
+➖⚪⚪⚫⚫⚪  ->  no flip
+➖⚪⚪⚫⚫➖  ->  no flip
+➖⚪⚪⚫⚪⚫  ->  no flip
+➖⚪⚪⚫⚪⚪  ->  no flip
+➖⚪⚪⚫⚪➖  ->  no flip
+➖⚪⚪⚫➖⚫  ->  no flip
+➖⚪⚪⚫➖⚪  ->  no flip
+➖⚪⚪⚫➖➖  ->  no flip
+➖⚪⚪⚪⚫⚫  ->  no flip
+➖⚪⚪⚪⚫⚪  ->  no flip
+➖⚪⚪⚪⚫➖  ->  no flip
+➖⚪⚪⚪⚪⚫  ->  no flip
+➖⚪⚪⚪⚪⚪  ->  no flip
+➖⚪⚪⚪⚪➖  ->  no flip
+➖⚪⚪⚪➖⚫  ->  no flip
+➖⚪⚪⚪➖⚪  ->  no flip
+➖⚪⚪⚪➖➖  ->  no flip
+➖⚪⚪➖⚫⚫  ->  no flip
+➖⚪⚪➖⚫⚪  ->  no flip
+➖⚪⚪➖⚫➖  ->  no flip
+➖⚪⚪➖⚪⚫  ->  no flip
+➖⚪⚪➖⚪⚪  ->  no flip
+➖⚪⚪➖⚪➖  ->  no flip
+➖⚪⚪➖➖⚫  ->  no flip
+➖⚪⚪➖➖⚪  ->  no flip
+➖⚪⚪➖➖➖  ->  no flip
+➖⚪➖⚫⚫⚫  ->  no flip
+➖⚪➖⚫⚫⚪  ->  no flip
+➖⚪➖⚫⚫➖  ->  no flip
+➖⚪➖⚫⚪⚫  ->  no flip
+➖⚪➖⚫⚪⚪  ->  no flip
+➖⚪➖⚫⚪➖  ->  no flip
+➖⚪➖⚫➖⚫  ->  no flip
+➖⚪➖⚫➖⚪  ->  no flip
+➖⚪➖⚫➖➖  ->  no flip
+➖⚪➖⚪⚫⚫  ->  no flip
+➖⚪➖⚪⚫⚪  ->  no flip
+➖⚪➖⚪⚫➖  ->  no flip
+➖⚪➖⚪⚪⚫  ->  no flip
+➖⚪➖⚪⚪⚪  ->  no flip
+➖⚪➖⚪⚪➖  ->  no flip
+➖⚪➖⚪➖⚫  ->  no flip
+➖⚪➖⚪➖⚪  ->  no flip
+➖⚪➖⚪➖➖  ->  no flip
+➖⚪➖➖⚫⚫  ->  no flip
+➖⚪➖➖⚫⚪  ->  no flip
+➖⚪➖➖⚫➖  ->  no flip
+➖⚪➖➖⚪⚫  ->  no flip
+➖⚪➖➖⚪⚪  ->  no flip
+➖⚪➖➖⚪➖  ->  no flip
+➖⚪➖➖➖⚫  ->  no flip
+➖⚪➖➖➖⚪  ->  no flip
+➖⚪➖➖➖➖  ->  no flip
+➖➖⚫⚫⚫⚫  ->  no flip
+➖➖⚫⚫⚫⚪  ->  no flip
+➖➖⚫⚫⚫➖  ->  no flip
+➖➖⚫⚫⚪⚫  ->  no flip
+➖➖⚫⚫⚪⚪  ->  no flip
+➖➖⚫⚫⚪➖  ->  no flip
+➖➖⚫⚫➖⚫  ->  no flip
+➖➖⚫⚫➖⚪  ->  no flip
+➖➖⚫⚫➖➖  ->  no flip
+➖➖⚫⚪⚫⚫  ->  no flip
+➖➖⚫⚪⚫⚪  ->  no flip
+➖➖⚫⚪⚫➖  ->  no flip
+➖➖⚫⚪⚪⚫  ->  no flip
+➖➖⚫⚪⚪⚪  ->  no flip
+➖➖⚫⚪⚪➖  ->  no flip
+➖➖⚫⚪➖⚫  ->  no flip
+➖➖⚫⚪➖⚪  ->  no flip
+➖➖⚫⚪➖➖  ->  no flip
+➖➖⚫➖⚫⚫  ->  no flip
+➖➖⚫➖⚫⚪  ->  no flip
+➖➖⚫➖⚫➖  ->  no flip
+➖➖⚫➖⚪⚫  ->  no flip
+➖➖⚫➖⚪⚪  ->  no flip
+➖➖⚫➖⚪➖  ->  no flip
+➖➖⚫➖➖⚫  ->  no flip
+➖➖⚫➖➖⚪  ->  no flip
+➖➖⚫➖➖➖  ->  no flip
+➖➖⚪⚫⚫⚫  ->  no flip
+➖➖⚪⚫⚫⚪  ->  no flip
+➖➖⚪⚫⚫➖  ->  no flip
+➖➖⚪⚫⚪⚫  ->  no flip
+➖➖⚪⚫⚪⚪  ->  no flip
+➖➖⚪⚫⚪➖  ->  no flip
+➖➖⚪⚫➖⚫  ->  no flip
+➖➖⚪⚫➖⚪  ->  no flip
+➖➖⚪⚫➖➖  ->  no flip
+➖➖⚪⚪⚫⚫  ->  no flip
+➖➖⚪⚪⚫⚪  ->  no flip
+➖➖⚪⚪⚫➖  ->  no flip
+➖➖⚪⚪⚪⚫  ->  no flip
+➖➖⚪⚪⚪⚪  ->  no flip
+➖➖⚪⚪⚪➖  ->  no flip
+➖➖⚪⚪➖⚫  ->  no flip
+➖➖⚪⚪➖⚪  ->  no flip
+➖➖⚪⚪➖➖  ->  no flip
+➖➖⚪➖⚫⚫  ->  no flip
+➖➖⚪➖⚫⚪  ->  no flip
+➖➖⚪➖⚫➖  ->  no flip
+➖➖⚪➖⚪⚫  ->  no flip
+➖➖⚪➖⚪⚪  ->  no flip
+➖➖⚪➖⚪➖  ->  no flip
+➖➖⚪➖➖⚫  ->  no flip
+➖➖⚪➖➖⚪  ->  no flip
+➖➖⚪➖➖➖  ->  no flip
+➖➖➖⚫⚫⚫  ->  no flip
+➖➖➖⚫⚫⚪  ->  no flip
+➖➖➖⚫⚫➖  ->  no flip
+➖➖➖⚫⚪⚫  ->  no flip
+➖➖➖⚫⚪⚪  ->  no flip
+➖➖➖⚫⚪➖  ->  no flip
+➖➖➖⚫➖⚫  ->  no flip
+➖➖➖⚫➖⚪  ->  no flip
+➖➖➖⚫➖➖  ->  no flip
+➖➖➖⚪⚫⚫  ->  no flip
+➖➖➖⚪⚫⚪  ->  no flip
+➖➖➖⚪⚫➖  ->  no flip
+➖➖➖⚪⚪⚫  ->  no flip
+➖➖➖⚪⚪⚪  ->  no flip
+➖➖➖⚪⚪➖  ->  no flip
+➖➖➖⚪➖⚫  ->  no flip
+➖➖➖⚪➖⚪  ->  no flip
+➖➖➖⚪➖➖  ->  no flip
+➖➖➖➖⚫⚫  ->  no flip
+➖➖➖➖⚫⚪  ->  no flip
+➖➖➖➖⚫➖  ->  no flip
+➖➖➖➖⚪⚫  ->  no flip
+➖➖➖➖⚪⚪  ->  no flip
+➖➖➖➖⚪➖  ->  no flip
+➖➖➖➖➖⚫  ->  no flip
+➖➖➖➖➖⚪  ->  no flip
+➖➖➖➖➖➖  ->  no flip
+
+SAME RESULT FROM DIFFERENT BOARDS (so the move can't be undone)
+
+⚫⚫⚫⚫⚫⚫  <-  ⚫⚫⚫⚫⚫⚫  or  ⚪⚫⚫⚫⚫⚫  or  ⚪⚪⚫⚫⚫⚫  or  ⚪⚪⚪⚫⚫⚫  or  ⚪⚪⚪⚪⚫⚫  or  ⚪⚪⚪⚪⚪⚫
+⚫⚫⚫⚫⚫⚪  <-  ⚫⚫⚫⚫⚫⚪  or  ⚪⚫⚫⚫⚫⚪  or  ⚪⚪⚫⚫⚫⚪  or  ⚪⚪⚪⚫⚫⚪  or  ⚪⚪⚪⚪⚫⚪
+⚫⚫⚫⚫⚫➖  <-  ⚫⚫⚫⚫⚫➖  or  ⚪⚫⚫⚫⚫➖  or  ⚪⚪⚫⚫⚫➖  or  ⚪⚪⚪⚫⚫➖  or  ⚪⚪⚪⚪⚫➖
+⚫⚫⚫⚫⚪⚫  <-  ⚫⚫⚫⚫⚪⚫  or  ⚪⚫⚫⚫⚪⚫  or  ⚪⚪⚫⚫⚪⚫  or  ⚪⚪⚪⚫⚪⚫
+⚫⚫⚫⚫⚪⚪  <-  ⚫⚫⚫⚫⚪⚪  or  ⚪⚫⚫⚫⚪⚪  or  ⚪⚪⚫⚫⚪⚪  or  ⚪⚪⚪⚫⚪⚪
+⚫⚫⚫⚫⚪➖  <-  ⚫⚫⚫⚫⚪➖  or  ⚪⚫⚫⚫⚪➖  or  ⚪⚪⚫⚫⚪➖  or  ⚪⚪⚪⚫⚪➖
+⚫⚫⚫⚫➖⚫  <-  ⚫⚫⚫⚫➖⚫  or  ⚪⚫⚫⚫➖⚫  or  ⚪⚪⚫⚫➖⚫  or  ⚪⚪⚪⚫➖⚫
+⚫⚫⚫⚫➖⚪  <-  ⚫⚫⚫⚫➖⚪  or  ⚪⚫⚫⚫➖⚪  or  ⚪⚪⚫⚫➖⚪  or  ⚪⚪⚪⚫➖⚪
+⚫⚫⚫⚫➖➖  <-  ⚫⚫⚫⚫➖➖  or  ⚪⚫⚫⚫➖➖  or  ⚪⚪⚫⚫➖➖  or  ⚪⚪⚪⚫➖➖
+⚫⚫⚫⚪⚫⚫  <-  ⚫⚫⚫⚪⚫⚫  or  ⚪⚫⚫⚪⚫⚫  or  ⚪⚪⚫⚪⚫⚫
+⚫⚫⚫⚪⚫⚪  <-  ⚫⚫⚫⚪⚫⚪  or  ⚪⚫⚫⚪⚫⚪  or  ⚪⚪⚫⚪⚫⚪
+⚫⚫⚫⚪⚫➖  <-  ⚫⚫⚫⚪⚫➖  or  ⚪⚫⚫⚪⚫➖  or  ⚪⚪⚫⚪⚫➖
+⚫⚫⚫⚪⚪⚫  <-  ⚫⚫⚫⚪⚪⚫  or  ⚪⚫⚫⚪⚪⚫  or  ⚪⚪⚫⚪⚪⚫
+⚫⚫⚫⚪⚪⚪  <-  ⚫⚫⚫⚪⚪⚪  or  ⚪⚫⚫⚪⚪⚪  or  ⚪⚪⚫⚪⚪⚪
+⚫⚫⚫⚪⚪➖  <-  ⚫⚫⚫⚪⚪➖  or  ⚪⚫⚫⚪⚪➖  or  ⚪⚪⚫⚪⚪➖
+⚫⚫⚫⚪➖⚫  <-  ⚫⚫⚫⚪➖⚫  or  ⚪⚫⚫⚪➖⚫  or  ⚪⚪⚫⚪➖⚫
+⚫⚫⚫⚪➖⚪  <-  ⚫⚫⚫⚪➖⚪  or  ⚪⚫⚫⚪➖⚪  or  ⚪⚪⚫⚪➖⚪
+⚫⚫⚫⚪➖➖  <-  ⚫⚫⚫⚪➖➖  or  ⚪⚫⚫⚪➖➖  or  ⚪⚪⚫⚪➖➖
+⚫⚫⚫➖⚫⚫  <-  ⚫⚫⚫➖⚫⚫  or  ⚪⚫⚫➖⚫⚫  or  ⚪⚪⚫➖⚫⚫
+⚫⚫⚫➖⚫⚪  <-  ⚫⚫⚫➖⚫⚪  or  ⚪⚫⚫➖⚫⚪  or  ⚪⚪⚫➖⚫⚪
+⚫⚫⚫➖⚫➖  <-  ⚫⚫⚫➖⚫➖  or  ⚪⚫⚫➖⚫➖  or  ⚪⚪⚫➖⚫➖
+⚫⚫⚫➖⚪⚫  <-  ⚫⚫⚫➖⚪⚫  or  ⚪⚫⚫➖⚪⚫  or  ⚪⚪⚫➖⚪⚫
+⚫⚫⚫➖⚪⚪  <-  ⚫⚫⚫➖⚪⚪  or  ⚪⚫⚫➖⚪⚪  or  ⚪⚪⚫➖⚪⚪
+⚫⚫⚫➖⚪➖  <-  ⚫⚫⚫➖⚪➖  or  ⚪⚫⚫➖⚪➖  or  ⚪⚪⚫➖⚪➖
+⚫⚫⚫➖➖⚫  <-  ⚫⚫⚫➖➖⚫  or  ⚪⚫⚫➖➖⚫  or  ⚪⚪⚫➖➖⚫
+⚫⚫⚫➖➖⚪  <-  ⚫⚫⚫➖➖⚪  or  ⚪⚫⚫➖➖⚪  or  ⚪⚪⚫➖➖⚪
+⚫⚫⚫➖➖➖  <-  ⚫⚫⚫➖➖➖  or  ⚪⚫⚫➖➖➖  or  ⚪⚪⚫➖➖➖
+⚫⚫⚪⚫⚫⚫  <-  ⚫⚫⚪⚫⚫⚫  or  ⚪⚫⚪⚫⚫⚫
+⚫⚫⚪⚫⚫⚪  <-  ⚫⚫⚪⚫⚫⚪  or  ⚪⚫⚪⚫⚫⚪
+⚫⚫⚪⚫⚫➖  <-  ⚫⚫⚪⚫⚫➖  or  ⚪⚫⚪⚫⚫➖
+⚫⚫⚪⚫⚪⚫  <-  ⚫⚫⚪⚫⚪⚫  or  ⚪⚫⚪⚫⚪⚫
+⚫⚫⚪⚫⚪⚪  <-  ⚫⚫⚪⚫⚪⚪  or  ⚪⚫⚪⚫⚪⚪
+⚫⚫⚪⚫⚪➖  <-  ⚫⚫⚪⚫⚪➖  or  ⚪⚫⚪⚫⚪➖
+⚫⚫⚪⚫➖⚫  <-  ⚫⚫⚪⚫➖⚫  or  ⚪⚫⚪⚫➖⚫
+⚫⚫⚪⚫➖⚪  <-  ⚫⚫⚪⚫➖⚪  or  ⚪⚫⚪⚫➖⚪
+⚫⚫⚪⚫➖➖  <-  ⚫⚫⚪⚫➖➖  or  ⚪⚫⚪⚫➖➖
+⚫⚫⚪⚪⚫⚫  <-  ⚫⚫⚪⚪⚫⚫  or  ⚪⚫⚪⚪⚫⚫
+⚫⚫⚪⚪⚫⚪  <-  ⚫⚫⚪⚪⚫⚪  or  ⚪⚫⚪⚪⚫⚪
+⚫⚫⚪⚪⚫➖  <-  ⚫⚫⚪⚪⚫➖  or  ⚪⚫⚪⚪⚫➖
+⚫⚫⚪⚪⚪⚫  <-  ⚫⚫⚪⚪⚪⚫  or  ⚪⚫⚪⚪⚪⚫
+⚫⚫⚪⚪⚪⚪  <-  ⚫⚫⚪⚪⚪⚪  or  ⚪⚫⚪⚪⚪⚪
+⚫⚫⚪⚪⚪➖  <-  ⚫⚫⚪⚪⚪➖  or  ⚪⚫⚪⚪⚪➖
+⚫⚫⚪⚪➖⚫  <-  ⚫⚫⚪⚪➖⚫  or  ⚪⚫⚪⚪➖⚫
+⚫⚫⚪⚪➖⚪  <-  ⚫⚫⚪⚪➖⚪  or  ⚪⚫⚪⚪➖⚪
+⚫⚫⚪⚪➖➖  <-  ⚫⚫⚪⚪➖➖  or  ⚪⚫⚪⚪➖➖
+⚫⚫⚪➖⚫⚫  <-  ⚫⚫⚪➖⚫⚫  or  ⚪⚫⚪➖⚫⚫
+⚫⚫⚪➖⚫⚪  <-  ⚫⚫⚪➖⚫⚪  or  ⚪⚫⚪➖⚫⚪
+⚫⚫⚪➖⚫➖  <-  ⚫⚫⚪➖⚫➖  or  ⚪⚫⚪➖⚫➖
+⚫⚫⚪➖⚪⚫  <-  ⚫⚫⚪➖⚪⚫  or  ⚪⚫⚪➖⚪⚫
+⚫⚫⚪➖⚪⚪  <-  ⚫⚫⚪➖⚪⚪  or  ⚪⚫⚪➖⚪⚪
+⚫⚫⚪➖⚪➖  <-  ⚫⚫⚪➖⚪➖  or  ⚪⚫⚪➖⚪➖
+⚫⚫⚪➖➖⚫  <-  ⚫⚫⚪➖➖⚫  or  ⚪⚫⚪➖➖⚫
+⚫⚫⚪➖➖⚪  <-  ⚫⚫⚪➖➖⚪  or  ⚪⚫⚪➖➖⚪
+⚫⚫⚪➖➖➖  <-  ⚫⚫⚪➖➖➖  or  ⚪⚫⚪➖➖➖
+⚫⚫➖⚫⚫⚫  <-  ⚫⚫➖⚫⚫⚫  or  ⚪⚫➖⚫⚫⚫
+⚫⚫➖⚫⚫⚪  <-  ⚫⚫➖⚫⚫⚪  or  ⚪⚫➖⚫⚫⚪
+⚫⚫➖⚫⚫➖  <-  ⚫⚫➖⚫⚫➖  or  ⚪⚫➖⚫⚫➖
+⚫⚫➖⚫⚪⚫  <-  ⚫⚫➖⚫⚪⚫  or  ⚪⚫➖⚫⚪⚫
+⚫⚫➖⚫⚪⚪  <-  ⚫⚫➖⚫⚪⚪  or  ⚪⚫➖⚫⚪⚪
+⚫⚫➖⚫⚪➖  <-  ⚫⚫➖⚫⚪➖  or  ⚪⚫➖⚫⚪➖
+⚫⚫➖⚫➖⚫  <-  ⚫⚫➖⚫➖⚫  or  ⚪⚫➖⚫➖⚫
+⚫⚫➖⚫➖⚪  <-  ⚫⚫➖⚫➖⚪  or  ⚪⚫➖⚫➖⚪
+⚫⚫➖⚫➖➖  <-  ⚫⚫➖⚫➖➖  or  ⚪⚫➖⚫➖➖
+⚫⚫➖⚪⚫⚫  <-  ⚫⚫➖⚪⚫⚫  or  ⚪⚫➖⚪⚫⚫
+⚫⚫➖⚪⚫⚪  <-  ⚫⚫➖⚪⚫⚪  or  ⚪⚫➖⚪⚫⚪
+⚫⚫➖⚪⚫➖  <-  ⚫⚫➖⚪⚫➖  or  ⚪⚫➖⚪⚫➖
+⚫⚫➖⚪⚪⚫  <-  ⚫⚫➖⚪⚪⚫  or  ⚪⚫➖⚪⚪⚫
+⚫⚫➖⚪⚪⚪  <-  ⚫⚫➖⚪⚪⚪  or  ⚪⚫➖⚪⚪⚪
+⚫⚫➖⚪⚪➖  <-  ⚫⚫➖⚪⚪➖  or  ⚪⚫➖⚪⚪➖
+⚫⚫➖⚪➖⚫  <-  ⚫⚫➖⚪➖⚫  or  ⚪⚫➖⚪➖⚫
+⚫⚫➖⚪➖⚪  <-  ⚫⚫➖⚪➖⚪  or  ⚪⚫➖⚪➖⚪
+⚫⚫➖⚪➖➖  <-  ⚫⚫➖⚪➖➖  or  ⚪⚫➖⚪➖➖
+⚫⚫➖➖⚫⚫  <-  ⚫⚫➖➖⚫⚫  or  ⚪⚫➖➖⚫⚫
+⚫⚫➖➖⚫⚪  <-  ⚫⚫➖➖⚫⚪  or  ⚪⚫➖➖⚫⚪
+⚫⚫➖➖⚫➖  <-  ⚫⚫➖➖⚫➖  or  ⚪⚫➖➖⚫➖
+⚫⚫➖➖⚪⚫  <-  ⚫⚫➖➖⚪⚫  or  ⚪⚫➖➖⚪⚫
+⚫⚫➖➖⚪⚪  <-  ⚫⚫➖➖⚪⚪  or  ⚪⚫➖➖⚪⚪
+⚫⚫➖➖⚪➖  <-  ⚫⚫➖➖⚪➖  or  ⚪⚫➖➖⚪➖
+⚫⚫➖➖➖⚫  <-  ⚫⚫➖➖➖⚫  or  ⚪⚫➖➖➖⚫
+⚫⚫➖➖➖⚪  <-  ⚫⚫➖➖➖⚪  or  ⚪⚫➖➖➖⚪
+⚫⚫➖➖➖➖  <-  ⚫⚫➖➖➖➖  or  ⚪⚫➖➖➖➖
+
+729 boards in, 608 different boards out
