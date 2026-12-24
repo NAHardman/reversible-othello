@@ -45,7 +45,7 @@ def picture(n):
 
 
 if __name__ == "__main__":
-    n = int(sys.argv[1]) if len(sys.argv) > 1 else 7
+    n = int(sys.argv[1]) if len(sys.argv) > 1 else 2
     path = Path(__file__).resolve().parent / "classical_results" / f"boards_n{n}.out"
     path.parent.mkdir(exist_ok=True)
     path.write_text(picture(n), encoding="utf-8")

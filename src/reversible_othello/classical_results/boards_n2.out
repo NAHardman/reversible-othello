@@ -1,0 +1,17 @@
+BEFORE AND AFTER (2 squares, Black plays just to the left)
+
+⚫⚫  ->  no flip
+⚫⚪  ->  no flip
+⚫➖  ->  no flip
+⚪⚫  ->  ⚫⚫
+⚪⚪  ->  no flip
+⚪➖  ->  no flip
+➖⚫  ->  no flip
+➖⚪  ->  no flip
+➖➖  ->  no flip
+
+SAME RESULT FROM DIFFERENT BOARDS (so the move can't be undone)
+
+⚫⚫  <-  ⚫⚫  or  ⚪⚫
+
+9 boards in, 8 different boards out
