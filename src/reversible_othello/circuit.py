@@ -37,6 +37,12 @@ def othello_circuit(n):
     return find_flips(n) + apply_flips(n)
 
 
+def tidy_circuit(n):
+    finding = find_flips(n)
+    working = finding[:-(n - 1)]        
+    return finding + working[::-1] + apply_flips(n)
+
+
 def load_board(line):
     bits = defaultdict(int)
     for i, square in enumerate(line, start=1):

@@ -4,6 +4,8 @@ MATRICES = {
     "H": np.array([[1, 1], [1, -1]]) / np.sqrt(2),
     "X": np.array([[0, 1], [1, 0]]),
     "Z": np.array([[1, 0], [0, -1]]),
+    "T": np.diag([1, np.exp(1j * np.pi / 4)]),
+    "TDG": np.diag([1, np.exp(-1j * np.pi / 4)]),
 }
 
 
